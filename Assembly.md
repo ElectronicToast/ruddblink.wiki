@@ -1,4 +1,8 @@
-# TL; DR
+RuddBlink was designed to be relatively easy to solder, with large components (0805, SOIC, and SOT-23). 
+
+However, the components are surface-mount and rather closely packed, in order to keep the keychain small and aesthetically pleasing. As such, you should have at least some experience with surface mount soldering before assembling RuddBlink.
+
+# Recommended Soldering Order
 
 1.  8 LEDs
 2.  R10, R11, C1, C2
