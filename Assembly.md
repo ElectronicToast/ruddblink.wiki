@@ -1,6 +1,7 @@
 # Assembly
 
 ## TL; DR
+
 1. Solder the 8 LEDs
 2. Solder R10, R11, C1, and C2
 3. Solder the ATtiny85 (SOIC-8)
