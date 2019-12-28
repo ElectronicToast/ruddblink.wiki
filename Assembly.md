@@ -11,7 +11,7 @@ However, the components are surface-mount and rather closely packed, in order to
 5.  74HC595 (SOIC-16)
 6.  R1-R8
 7.  Button and slide switch
-8.  MOSFET (SOT-23)
+8.  MOSFET (SOT-23) and fuse
 9.  Battery holder
 
 # Details
